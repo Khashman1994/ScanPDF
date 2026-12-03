@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+public/vendor
+public/icons
+app/icon.png
+*.tsbuildinfo
+next-env.d.ts
